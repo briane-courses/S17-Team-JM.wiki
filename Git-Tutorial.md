@@ -8,7 +8,7 @@ So first things first, here are a couple of reasons of the top of my head why yo
 * Once you get the hang of it, it feels like cool #imahacker feel shit. 
 * Its easier to track down changes both your team mates and yours. 
 * code suddenly isn't working and you don't know what you changed that made it that way? git solves thy problems.
-* code easier to integrate 
+* code is easier to integrate 
 * seriously, sobrang cool mag cmd git 
 * very useful and valuable skill for work life(both corporate or startup). really. you can put that under technical skills.
 
@@ -16,11 +16,11 @@ So first things first, here are a couple of reasons of the top of my head why yo
 okay so to start:
 if you haven't already download git
 https://git-for-windows.github.io
-1. download and install. you know you did it right when you type git in cmd and this comes out:
+ download and install. you know you did it right when you type "git" in cmd and this comes out:
 [[images/1.png]]
 
 
-2. so yeah, after that clone the team repository
+ so yeah, after that clone the team repository
 [[images/2.png]]
 *note: you can get the link in the "clone or download button from the actual github website team repo.
 or this, which i copied from there: https://github.com/SOFENGG-T1AY1617/S17-Team-JM.git
@@ -59,4 +59,48 @@ same goes if i want to look at Nicolle's work or anyone else's for that matter:
 Right, now suppose i made some new code and i want to push to my own branch:
 NOTE THAT: _push___ simply mean upload in git terms. 
 
+Okay so moving on, Lets say i made some new code work 
 
+[[images/10.png]]
+
+saved it as sample.jpg
+
+id type in **git status**
+ this will come up:
+[[images/9.png]]
+
+"untracked" kinda means that there are new files or code that is not present in the git repository. 
+
+so like what the cmd message says, i just need to do: "git add sample.java" and if i type git status again:
+
+[[images/11.png]]
+
+Okay, now SUPPOSE i have some changes to the sample.java file, like i added a new line of code or deleted parts of it. if i use "git status" again this will happen.
+
+[[images/12.png]]
+
+so like what it says, i have modified the file.
+
+
+so now to commit the changes use:
+**git commit -m "Commit message"**
+
+now the files are committed to the head, but not in our repo yet.
+
+so simply use:
+**git push origin HEAD:"b"** ----where by is your branch or whatever branch you wanted
+
+in my case i pushed it in "samplebranch" and so if i check the github website: 
+[[images/13.png]]
+
+so yeah, thats the gist of it.
+to end, I'm in no way a master of git. i still look for tutorials from time to time. but i hoped this would be good to start things of for you guys. in case this hasn't helped or you need more info, check out the following sites: 
+
+
+http://rogerdudler.github.io/git-guide/ btw, this is my Main source.
+
+working with remotes:
+https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes
+
+pushing local branch to remote:
+http://stackoverflow.com/questions/2765421/how-to-push-a-new-local-branch-to-a-remote-git-repository-and-track-it-too
