@@ -93,6 +93,14 @@ so simply use:
 in my case i pushed it in "samplebranch" and so if i check the github website: 
 [[images/13.png]]
 
+
+after that if you look at the github website, 
+you will something like comapre and pull request.
+clicking on it will let you see the changes you made and if there are no conflicts with the master branch, it should be able to say "able to merge."
+
+after that put on in the descriptions the stuff that you did and click "Create pull request."
+
+
 so yeah, thats the gist of it.
 to end, I'm in no way a master of git. i still look for tutorials from time to time. but i hoped this would be good to start things off for you guys. in case this hasn't helped or you need more info, check out the following sites: 
 
