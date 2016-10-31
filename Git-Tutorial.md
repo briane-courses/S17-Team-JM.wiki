@@ -94,7 +94,7 @@ in my case i pushed it in "samplebranch" and so if i check the github website:
 [[images/13.png]]
 
 so yeah, thats the gist of it.
-to end, I'm in no way a master of git. i still look for tutorials from time to time. but i hoped this would be good to start things of for you guys. in case this hasn't helped or you need more info, check out the following sites: 
+to end, I'm in no way a master of git. i still look for tutorials from time to time. but i hoped this would be good to start things off for you guys. in case this hasn't helped or you need more info, check out the following sites: 
 
 
 http://rogerdudler.github.io/git-guide/ btw, this is my Main source.
